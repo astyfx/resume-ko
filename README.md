@@ -98,7 +98,7 @@ Engineering Manager · Frontend / Product Engineering
 
 ## 학력
 
-- 아주대학교 미디어학부 학사
+- 아주대학교 미디어학부 학사 (2013년 졸업)
 
 ---
 
