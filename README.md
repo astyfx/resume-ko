@@ -1,112 +1,105 @@
-# 김진오
-- 남자
-- 1988년 6월 23일
-- 경기도 수원시 거주
-- 아주대학교 미디어학부 (15' 졸)
+# 김진오 (Jacob Kim)
 
-## 경험
+Engineering Manager · Frontend / Product Engineering
 
-### 프로그래밍 언어
-언 어|수 준|설 명
----|---|---
-Python|**운영 경험**|현재 사용하고 있는 주언어로, Django, Flask 기반으로 한 웹프레임워크 기반 개발 경험이 있습니다.(2.7.x)
-Java|**운영 경험**|Spring Framework(3.2.x, 4.x, Boot, Spring Data JPA, Spring Security)기반으로한 웹 서비스 제작 경험이 있습니다.(부언어)
-C|기초 수준|포인터에 대해 이해하고 있으며, 이를 이용해 linked list, stack, queue 등의 자료구조를 구현할 수 있습니다.
-JavaScript|**운영 경험**|전반적인 언어와 ECMA, 자바스크립트 만의 특징을 이해하고 있으며, jQuery, AngularJS 등을 활용한 개발 경험이 있습니다.
-HTML|**운영 경험**|HTML5에서 도입된 요소 및 속성에 대해 이해하고 있습니다.
-CSS|**운영 경험**|Bootstrap 3, Semantic UI 등을 활용한 반응형 레이아웃 구현 경험이 있습니다. SASS를 통해 구조화된 stylesheet 코딩을 할 수 있습니다.(Less, Scss사용 경험)
-Node.js|기초 수준|Express.js, Hapi.js를 이용한 코딩 경험이 있습니다.Asynchronous, Synchronous의 차이점 및 Node의 장점을 이해하고 있습니다.
+[LinkedIn](https://www.linkedin.com/in/astyfx/) · [GitHub](https://github.com/astyfx)
 
-### DBMS
-프로그램|수 준|설 명
----|---|---
-MySQL|**운영 경험**|MyISAM와 InnoDB의 차이점을 이해하고 있습니다. 스키마를 설계할 수 있으며, 쿼리의 응답 속도를 높이기 위해 인덱싱을 하고 실행 계획을 평가할 수 있습니다.
-Redis|활용 가능|Key-Value Store를 이해하고 활용할 수 있으며, Redis를 메시지 큐로 사용한 경험이 있습니다.(Celery)
-MongoDB|기초 수준|NoSQL에 대한 지식을 위한 공부를 한적이 있으며, 회사내의 프로젝트에서 일부 사용한 경험이 있습니다.
+## 소개
 
-### 웹 프레임워크
-프레임워크|수 준|설 명
----|---|---
-Spring|**운영 경험**|3.2.x 버전 기반 개발경험이 있으며, 최근에는 Spring Boot, Spring Data JPA, Spring Security기반으로 프로젝트 개발을 진행하고 있습니다.(외주:[Reshare][reshare], 외주:[Bitsquare][bitsquare] 등)
-Django|**운영 경험**|1.6.x 버전 기반 개발 경험이 있으며, 개인 프로젝트 및 외주 프로젝트 개발에 사용하였습니다.(외주:[Youclip][youclip] 등)
-Flask|**운영 경험**|0.10.x  버전 기반 개발 경험이 있으며, 개인 프로젝트 및 외주, 회사 자체 프로젝트 개발에 사용하였습니다. Static Rendering 기반 및 REST Api 기반으로 개발하였습니다.(개인:[Stacklion][stacklion], 회사:[Buckets][buckets])
-AngularJS|**운영 경험**|1.3.x 버전 기반 개발 경험이 있으며, Scope, Directive, Data Binding, Modulize 등을 이해하고 있으며, JWT를 사용한 Authentication에 대한 경험이 있습니다.(회사:[Buckets][buckets])
-Celery|**운영 경험**|Redis 메시지 큐 기반으로 Task Management Tool로서 활용한 경험이 있습니다.
+2013년 Datasquare에서 웹 서비스 개발로 경력을 시작했고, 2015년 Sendbird에 Full Stack Engineer로 합류해 초기 고객지원 제품을 개발했습니다. 이후 Frontend Engineer로 Dashboard, 개발자 문서, Desk의 초기 웹 애플리케이션 개발에 참여했고 기업 고객용 역할·권한과 가입·온보딩 흐름을 구현했습니다.
 
-### 방법론
-주 제|수 준|설 명
----|---|---
-Agile Scrum|활용 가능|스크럼 방법론이 지향하는 바를 알고 있으며, 회고의 중요성에 대해 이해하고 있습니다.
-TDD|기초 수준|TDD가 설계, 품질, 리팩토링에 주는 좋은 영향을 이해하고 있습니다. 단순한 코딩 방법론이 아니라, 오히려 문화적인 문제이고 개발 패러다임이라는 것을 이해하고 있습니다.
+2020년부터 Engineering Manager로 일하고 있습니다. 여러 제품의 프론트엔드 개발 요청과 담당자 배정, 제품·디자인·백엔드·Platform 조직과의 범위 조율을 맡고 있습니다. 관리 업무와 함께 AI 고객지원 제품의 기능, 공통 개발 도구와 릴리스 자동화를 직접 구현합니다.
 
-### 서버
-서비스|수 준|설 명
----|---|---
-AWS|활용 가능|EC2, RDS 기반 설정 및 운영 경험이 있습니다.
-Google App Engine|활용 가능|앱엔진 기반 서비스 개발 경험이 있으며([Stacklion][stacklion], 현재 Linux기반 서버로 이전), Cloud SQL 등 앱엔진 기반 서비스 및 API 활용 경험이 있습니다. 앱엔진을 활용한 개발에 대한 대학생 대상 강의 경험이 있습니다.(멋쟁이 사자처럼)
+## 경력 요약
 
-### 개발도구
-서비스|수 준|설 명
----|---|---
-Git|활용 가능|Git을 사내에 도입했으며, 협업을 해 본 경험이 있습니다.
-Jetbrain Tools(Intellij, Pycharm, Webstorm)|활용 가능|주로 쓰는 IDE이며, 각 언어/프레임워크에 대한 환경세팅 및 디버깅을 할 수 있습니다.
-JIRA, Confluence|활용 가능|JIRA, Confluence를 팀에 도입한 경험이 있으며, 개발 협업에 있어서 이슈 트래커와 공동 문서 편집 도구의 중요성에 대해 이해하고 있습니다.
-Bower|활용 가능|Bower를 활용한 Library Dependency Management를 할 수 있습니다.
-Gulp|활용 가능|Gulp를 활용하여 간단한 Task작성 및 Static 컨텐츠 관리를 할 수 있습니다.
+| 회사       | 역할                | 기간              |
+| ---------- | ------------------- | ----------------- |
+| Sendbird   | Engineering Manager | 2020.07 – 현재    |
+| Sendbird   | Frontend Engineer   | 2016.06 – 2020.07 |
+| Sendbird   | Full Stack Engineer | 2015.06 – 2016.06 |
+| Datasquare | Full Stack Engineer | 2013.08 – 2015.04 |
 
-## 프로젝트 및 SI
-년도|클라이언트|작업 사항(프레임워크, 언어)
----|---|---
-2013|와일드파이어|'[Naldo][naldo]' 모바일 웹 UI 개발(JSP)
-2013|소셜구루|'캐시메이크' 관리자 사이트 개발(Spring)
-2013|(주)데이터스퀘어|모바일 기반 교육 어플리케이션 '풀어서 잠금해제' 관리자 사이트 개발(Spring)
-2013|KIST(Korea Institute of Science and Technology)|외국인 게스트 하우스 터치 기반 사이나지 서비스 개발(Spring)
-2013|(주)데이터스퀘어|클라우드 기반 MICE 솔루션 관리자 콘솔 개발(Spring)
-2013|시디아|'Planitrip' 관리자 사이트 개발(Spring)
-2014|소셜구루|'가위바위보팡' 관리자 사이트 개발(Spring)
-2014|(주)아이템매니아|'마일리지 생성기' 관리자 사이트 개발(Spring)
-2014|(주)원홀딩스|THE M:ALL 쇼핑몰/카페/소셜 웹 사이트 개발(Django)
-2014|와일드파이어|'[Naldo][naldo]' 유지보수 개발
-2014|Youclip.co.kr|'[Youclip][youclip]' 서버 및 프론트 엔드 개발(Django)
-2014|Bitsquare.co.kr|'[Bitsquare][bitsquare]' 서버 및 프론트 엔드 개발(Spring Boot)
-2014|Goya Corp.|'24Hours' SNS 서비스 관리자 사이트 개발(Spring Boot)
-2014|Valup|'[Reshare.kr][reshare]' 서버 및 프론트 엔드 개발(Spring Boot)
-2014|(주)데이터스퀘어|'[Buckets.kr][buckets]' 서버 및 프론트 엔드 개발(Flask REST Api, AngularJS)
-2014|개인 프로젝트|'[Stacklion.com][stacklion]' 프로그래밍 Q&A 서비스(멋쟁이 사자처럼 활동 지원, 코드스터디, 라이크라이언 연계, Flask)
+## 경력 상세
 
-## 개인 평가
-### 장점
-- 한가지 문제를 해결하는 방법에 있어서 가장 효율적인 방법을 찾기 위해 끊임없이 노력합니다.
-- 사내 문화와 업무 협업 프로세스의 중요성을 이해하고 있습니다.
-- 문제가 발생했을 때, 문제임을 인식하는데에 능통하며, 문제를 다른 사람과 함께 해결하기 위해 항상 논의합니다.
-- 항상 공부하고 있으며, 자신이 부족하다고 생각하여, 자만하지 않으려고 노력합니다.
-- 항상 신기술을 탐구하며, 신기술이 현재 제작한 프로그램에 적용 될 수 있는지 연구합니다.
+### Sendbird
 
-### 단점
-- 컴퓨터 공학 전공으로 시작한게 아니라, 컴퓨터 공학의 기본적인 부분에 대한 지식이 부족합니다. 항상 이부분을 채우기 위해 노력중이며, 기본기를 소홀히 하지 않으려고 항상 공부하고 있습니다.
-- 게임을 좋아하며, 생활패턴 관리능력이 부족한 편입니다. 최근에는 생활패턴을 바꿔보자 노력중입니다.
-- 자기주장이 강한편이지만 항상 다른 사람의 의견을 귀담아 듣기 위해 노력중입니다.
+채팅·통화 API와 AI 고객지원 제품을 제공하는 B2B SaaS 회사입니다.
 
-## 목표
-### 웹 서비스 마이스터
-- 웹 서비스를 통해 할 수 있는 것에 대한 모든 것을 이해하고 할 수 있는 능력자가 되고 싶습니다. 웹 서비스를 통해 항상 사람들을 마주하며 살고 싶습니다.
+### Engineering Manager · 2020.07 – 현재
 
-## 기타 관심사
-- 세계 각지의 다양한 여행지에 대한 관심이 많습니다.
-- 영화 기술에 대한 관심이 많으며, 학교 전공을 통해서 깊게 공부한 적도 있습니다.
-- 예술(미술)에 관심이 많으며, 미술 동아리 활동 및 컴퓨터 그래픽을 공부한 적이 있습니다.
-- 요리를 배우려고 하고, 항상 관심을 갖고 정진하고 있습니다.
+#### 프론트엔드 팀 운영
 
-## 참고
-- [Github](http://github.com/astyfx)
-- [Tumblr](http://astyfx.tumblr.com/)
-- [Twitter](https://twitter.com/astyfx)
-- [Facebook](https://www.facebook.com/astyfx)
-- [LinkedIn](https://www.linkedin.com/in/astyfx)
+2023년 시작된 프론트엔드 협업 절차에서 Chat, Desk, Calls와 공통 Dashboard의 개발 요청 창구를 맡았습니다.
 
-[youclip]: http://youclip.co.kr
-[stacklion]: http://stacklion.com
-[reshare]: http://reshare.kr
-[bitsquare]: http://bitsquare.co.kr
-[buckets]: http://buckets.kr
-[naldo]: http://naldo.co.kr
+- 초기 RFC·PRD를 검토하고 FE 담당자 배정과 장기 TF 인력 요청을 조율했습니다.
+- 요구사항에 따라 프론트엔드와 백엔드의 구현 책임을 구분하고 업무 배분 담당자를 안내했습니다.
+- FE 컨트랙터 채용에서 기술 과제 평가를 확인해 면접 진행 여부를 결정하고 면접관 구성을 조율했습니다.
+
+#### 대시보드 이전 · 2026
+
+- 기존 기능의 이전과 버그·장애 대응 유지를 우선하고, 전면 재작성은 범위에서 제외했습니다.
+- 실행 담당 엔지니어와 함께 Platform 조직과 배포 환경·저장소 권한 의존성을 조율했습니다.
+
+#### AI 고객지원 제품 · 2025 – 2026
+
+- AI Agent 대시보드 초기 데모의 프론트엔드 개발을 이끌었습니다.
+- 고객 만족도 설문(CSAT) 설정, 상담 배정 백업 그룹, 미응답 티켓 화면을 직접 구현했습니다.
+- 중단된 이벤트 스트림의 복구를 구현하고 프론트엔드·서버 연결 규약을 문서화했습니다.
+- 제품·디자인 요구와 구현의 차이를 프론트엔드 수정 사항, 서버 요청, 정책 결정이 필요한 질문으로 나눠 정리했습니다.
+
+기술: React, TypeScript, TanStack Query, Vite, Vitest
+
+#### 개발 기반과 작업 방식 · 2022, 2026
+
+- 반복되던 릴리스 생성 작업을 GitHub Actions 워크플로로 자동화했습니다(2022).
+- 사내 개발 도구에서 이슈 관리 웹 UI와 MCP 서버, 도구 간 공통 인증·권한, 재사용 UI를 구현했습니다(2026).
+- 팀의 AI 보조 개발 지침과 작업 기록·인수인계·검증 방식 정비를 추진했습니다(2026).
+
+기술: TypeScript, React, Model Context Protocol(MCP), GitHub Actions
+
+### Frontend Engineer · 2016.06 – 2020.07
+
+#### Dashboard · 개발자 문서 · 2016 – 2019
+
+- Dashboard와 개발자 문서 사이트의 초기 개발에 참여했고, 2019년 문서 사이트 개편에 참여했습니다.
+- Dashboard의 역할·권한 관리를 구현하고 가입·온보딩 흐름을 재구성했습니다(2019).
+
+기술: React, Redux, TypeScript, styled-components, Webpack, Python(Django)
+
+#### Desk · 2017
+
+- 고객지원 제품 Desk의 초기 웹 애플리케이션에서 티켓·상담원 관리 화면과 실시간 상태 처리를 구현했습니다.
+
+기술: React
+
+### Full Stack Engineer · 2015.06 – 2016.06
+
+- Jiver Plus를 개발·유지보수하고, 고객지원 제품 Jiver Care의 초기 버전을 개발했습니다.
+- 초기 푸시 서버와 회사 웹사이트·Dashboard의 초기 버전을 개발했습니다.
+- Sendbird Chat의 .NET·Unity SDK v2 초기 버전을 개발했습니다(2016.01–2016.10).
+
+기술: Python(Django), Node.js, AngularJS, Docker
+
+### Datasquare · Full Stack Engineer · 2013.08 – 2015.04
+
+- 웹 서비스와 관리자 사이트의 서버·프론트엔드를 개발했습니다.
+
+기술: Python(Flask), Java(Spring), AngularJS
+
+## 오픈소스
+
+- [Stave](https://github.com/sendbird/stave): AI 코딩 에이전트를 위한 데스크톱 작업 공간입니다. 직접 시작해 개발·유지보수하고 있습니다. (Electron, React, TypeScript)
+
+## 기술
+
+- 주력: TypeScript, React, 프론트엔드 아키텍처, 클라이언트–서버 연동
+- 개발 환경: Vite, Vitest, Playwright, GitHub Actions
+- 이전 경험: Redux, styled-components, Webpack, Python(Django)
+
+## 학력
+
+- 아주대학교 미디어학부 학사
+
+---
+
+최종 수정: 2026년 12월
